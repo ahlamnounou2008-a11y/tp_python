@@ -4,3 +4,4 @@ if r==0:
     print(N ,"est pair")
 else:
     print(N ,"est impair")
+    
