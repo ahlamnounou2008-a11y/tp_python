@@ -10,3 +10,4 @@ elif A1>A2>A3:
     print(N1)
 elif A2>A1>A3:
     print(N2)
+    
