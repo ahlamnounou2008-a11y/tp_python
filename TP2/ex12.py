@@ -24,3 +24,4 @@ else:
         print("Une solution réelle unique : x =", x)
     else:
         print("Pas de solution réelle.")
+        
