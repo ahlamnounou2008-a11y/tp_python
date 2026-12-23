@@ -3,3 +3,4 @@ if l in "aeiouy":
     print("Voyelle")
 else:
     print("Consonne")
+    
