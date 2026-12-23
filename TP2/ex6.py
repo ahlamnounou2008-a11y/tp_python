@@ -8,3 +8,4 @@ if A>0 and B>0:
         print(A,"n'est pas divisible par",B)
 else:
     print("veuillez saisir des nombres strictement positifs")
+    
