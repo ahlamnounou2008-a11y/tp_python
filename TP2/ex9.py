@@ -5,3 +5,4 @@ elif "a" <= c <= "z":
     print("Lettre minuscule")
 else:
     print("Autre caractère")
+    
