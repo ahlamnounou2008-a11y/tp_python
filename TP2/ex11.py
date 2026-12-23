@@ -15,3 +15,4 @@ elif j == 6:
     print("Samedi")
 else:
     print("Erreur ")
+    
